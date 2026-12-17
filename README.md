@@ -1,7 +1,3 @@
-[README.md](https://github.com/user-attachments/files/27541493/README.md)
-
-Swagger: [[https://inclusiva-jobs-aspnet--vivisds12.replit.app/swagger/index.html](https://inclusiva-jobs-aspnet--vivisds12.replit.app/swagger/index.html)]
-
 # 💼 InclusivaJobs
 
 O InclusivaJobs é uma plataforma web desenvolvida com ASP.NET Core MVC voltada para inclusão e gerenciamento de oportunidades profissionais.
@@ -56,13 +52,13 @@ wwwroot/
 ### 1️⃣ Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/inclusivajobs.git
+git clone https://github.com/Falandimho/inclusivaJobs-aspnet.git
 ```
 
 ### 2️⃣ Acesse o diretório
 
 ```bash
-cd inclusivajobs
+cd inclusivaJobs-aspnet
 ```
 
 ### 3️⃣ Configure o banco de dados
